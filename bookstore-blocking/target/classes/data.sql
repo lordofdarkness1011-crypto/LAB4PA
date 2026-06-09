@@ -1,0 +1,10 @@
+INSERT INTO libros (titulo, autor, precio, categoria) VALUES ('Clean Code', 'Robert C. Martin', 39.99, 'PROGRAMACION');
+INSERT INTO libros (titulo, autor, precio, categoria) VALUES ('Effective Java', 'Joshua Bloch', 45.50, 'PROGRAMACION');
+INSERT INTO libros (titulo, autor, precio, categoria) VALUES ('Cien años de soledad', 'Gabriel García Márquez', 22.00, 'NOVELA');
+INSERT INTO libros (titulo, autor, precio, categoria) VALUES ('Sapiens', 'Yuval Noah Harari', 28.75, 'HISTORIA');
+INSERT INTO libros (titulo, autor, precio, categoria) VALUES ('El Principito', 'Antoine de Saint-Exupéry', 15.00, 'FICCION');
+INSERT INTO libros (titulo, autor, precio, categoria) VALUES ('1984', 'George Orwell', 20.00, 'FICCION');
+INSERT INTO libros (titulo, autor, precio, categoria) VALUES ('Don Quijote de la Mancha', 'Miguel de Cervantes', 25.50, 'NOVELA');
+INSERT INTO libros (titulo, autor, precio, categoria) VALUES ('Head First Design Patterns', 'Eric Freeman', 42.00, 'PROGRAMACION');
+INSERT INTO libros (titulo, autor, precio, categoria) VALUES ('Breve historia del tiempo', 'Stephen Hawking', 30.00, 'CIENCIA');
+INSERT INTO libros (titulo, autor, precio, categoria) VALUES ('El nombre de la rosa', 'Umberto Eco', 21.00, 'NOVELA');
